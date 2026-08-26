@@ -28,8 +28,6 @@ This project analyzes college students' food choices and dietary habits using Ta
 - Comprehensive Analysis and Dietary Strategies with Tableau A College Food Choices Case Study.twbx
 - food_coded.csv
 
-## Tableau Public
-https://public.tableau.com/views/ComprehensiveAnalysisandDietaryStrategieswithTableauACollegeFoodChoicesCaseStudy_17832668600480/CollegeFoodChoicesAnalysis
 
 ## GitHub Repository
-https://github.com/pavanisri-hub/Comprehensive-Analysis-and-Dietary-Strategies-with-Tableau
+https://github.com/sravanichennuboina0/Comprehensive-analysis-and-dietary-strategies-with-tableau/tree/main
